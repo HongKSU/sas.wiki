@@ -1,5 +1,5 @@
 ## Conversion between number and char, date
-
+https://communities.sas.com/t5/SAS-Programming/how-to-convert-char-var-to-sas-date/td-p/45067
 https://support.sas.com/kb/24/590.html
 https://support.sas.com/kb/24/591.html
 https://sasexamplecode.com/how-to-easily-convert-a-number-to-a-date-in-sas/
